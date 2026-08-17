@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#274a88">
+  <title>星座の光診断｜星の学園リリス</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Yomogi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="zodiac-app">
+  <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <main class="app-shell">
+    <header class="brand"><span class="brand-sun">✦</span><span>STAR SCHOOL LILIS</span></header>
+
+    <section id="start-screen" class="screen active hero">
+      <div class="hero-copy">
+        <p class="eyebrow">星の学園リリス · 星座アプリ</p>
+        <h1>あなたの中の<br><em>星の光</em>を見つけよう！</h1>
+        <p class="lead">8つの質問で、あなたらしく輝く<br>「光のタイプ」がわかるよ。</p>
+        <button class="primary" id="start-button">診断をはじめる <span>→</span></button>
+        <p class="tiny">約2分でできるよ。どの答えも、すてきなあなたの一部。</p>
+      </div>
+      <div class="guide-wrap"><img src="assets/header-guide.png" alt="星の光を案内するキャラクター" class="guide hero-guide"></div>
+      <aside class="speech">こんにちは！<br>いっしょに星を探そう ☺</aside>
+    </section>
+
+    <section id="quiz-screen" class="screen quiz-screen" aria-live="polite">
+      <div class="quiz-top"><span id="count">質問 1 / 8</span><div class="progress"><span id="progress-fill"></span></div></div>
+      <div class="question-card">
+        <img src="assets/guide-avatar.png" alt="" class="guide mini-guide">
+        <p class="question-no" id="question-no">QUESTION 01</p>
+        <h2 id="question-text"></h2>
+        <div id="answers" class="answers"></div>
+      </div>
+      <button class="back" id="back-button" type="button">← ひとつ前にもどる</button>
+    </section>
+
+    <section id="result-screen" class="screen result-screen">
+      <div id="result-card" class="result-card"><img id="result-image" src="" alt="診断結果カード"></div>
+      <div class="result-actions">
+        <button class="primary" id="save-button" type="button">↓ この画像をダウンロード</button>
+        <button class="secondary" id="share-button">結果をシェア</button>
+        <button class="text-button" id="retry-button">もう一度診断する</button>
+      </div>
+      <p id="share-note" class="tiny"></p>
+
+      <section class="zodiac-guidance" aria-label="物語と星よみセッションのご案内">
+        <div class="book-guidance">
+          <p class="eyebrow">この光に出会える物語</p>
+          <h2>『星の学園リリス』獅子座編</h2>
+          <p>守りたいものがあるから、強くなれる。<br>太陽のような勇気を描く、獅子座の物語です。</p>
+          <a class="book-link" href="https://amzn.asia/d/0g0059A3" target="_blank" rel="noopener noreferrer">獅子座の光に出会う絵本を見る <b>↗</b></a>
+          <a class="author-link" href="https://www.amazon.co.jp/stores/%E4%BD%90%E5%A5%88/author/B0FS1NDYR6?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener noreferrer">佐奈のAmazon著者ページを見る　↗</a>
+        </div>
+        <a class="zodiac-session" href="https://ws.formzu.net/dist/S26193849/" target="_blank" rel="noopener noreferrer">
+          <span>あなたの星を、もっと深く知りたいあなたへ</span>
+          <i aria-hidden="true">✦</i>
+          <small>自分の星を読み解く</small>
+          <strong>星よみセッション　→</strong>
+        </a>
+      </section>
+    </section>
+
+    <section class="daily" aria-labelledby="daily-title">
+      <div><p class="eyebrow" id="daily-date">TODAY'S STAR MESSAGE</p><h2 id="daily-title">今日の星あかりチャレンジ</h2><p id="daily-text"></p></div>
+      <span class="daily-mark">✦</span>
+    </section>
+    <footer>星の学園リリスから、あなたへ。<br><span>あなたの中の光は、いつでもここにあるよ。</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
